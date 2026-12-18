@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#06122b" />
+  <title>Map Check · Booth board</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="./icon.svg" alt="" />
+      <h1>MAP CHECK</h1>
+      <div class="tag">Hands on the lane. Eyes on the map.<small id="today"></small></div>
+    </header>
+    <section>
+      <h2 class="gold">HIGH SCORE TODAY</h2>
+      <ol id="scores"></ol>
+    </section>
+    <div class="right">
+      <section>
+        <h2 class="good">SHARPEST EYES TODAY</h2>
+        <ol id="eyes"></ol>
+      </section>
+      <section id="live">
+        <h2 id="live-h">NEXT UP: YOU</h2>
+        <div class="big" id="live-big">–</div>
+        <div class="row" id="live-row"></div>
+      </section>
+    </div>
+    <footer>
+      <span>Scores are saved on this machine only: no Wi-Fi, no accounts. The board resets at midnight.</span>
+      <span id="op">
+        <button id="csv">Export CSV</button>
+        <button id="clear-day" class="warn">Clear today</button>
+      </span>
+    </footer>
+  </div>
+  <div id="pulse"><div class="msg"><b id="pulse-b"></b><span id="pulse-s"></span></div></div>
+  <script type="module" src="./src/board.ts"></script>
+</body>
+</html>

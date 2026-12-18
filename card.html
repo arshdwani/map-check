@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#06122b" />
+  <meta name="description" content="A Map Check score card: hunters seen, last hits, and the gap to the pro bot." />
+  <title>Map Check · My card</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <main>
+    <header><img src="./icon.svg" alt="" /><span>MAP CHECK</span></header>
+    <article id="card" hidden>
+      <p class="who"><b id="ini"></b> <span id="day"></span></p>
+      <h1 id="title"></h1>
+      <p class="score"><span>SCORE</span> <b id="score"></b></p>
+      <div class="tiles">
+        <div class="tile eyes"><span>EYES · hunters seen</span><b id="eyes"></b><small id="eyes-s"></small></div>
+        <div class="tile hands"><span>HANDS · last hits</span><b id="hands"></b><small id="hands-s"></small></div>
+      </div>
+      <p class="pro" id="pro"></p>
+      <button id="share" type="button" hidden>Share my card</button>
+    </article>
+    <section class="cta">
+      <p class="tag">Hands on the lane. Eyes on the map.</p>
+      <p>Pros check the minimap every few seconds while they farm. Map Check is a 90-second game that trains it.</p>
+      <a class="play" href="./">Play Map Check</a>
+    </section>
+    <footer>Made for the Cloud9 × JetBrains booth · built with WebStorm · your numbers live only in this link</footer>
+  </main>
+  <script type="module" src="./src/card.ts"></script>
+</body>
+</html>

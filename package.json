@@ -1,0 +1,25 @@
+{
+  "name": "map-check",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Booth mini game for the Cloud9 x JetBrains Sky's The Limit 2026 hackathon (Category 3)",
+  "scripts": {
+    "dev": "vite --port 5181 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 5182 --strictPort",
+    "test": "vitest run",
+    "soak": "node --expose-gc tools/soak.ts",
+    "ide:check": "node tools/ide-check.mjs",
+    "balance": "node tools/balance.ts 40",
+    "check:booth": "vite build && node tools/booth-check.mjs offline board touch qr",
+    "soak:browser": "vite build && node tools/booth-check.mjs soak 5 8"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

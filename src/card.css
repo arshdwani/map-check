@@ -1,0 +1,24 @@
+/* The take-home card a phone opens from the QR on the score card. */
+:root { --ink: #f4f8ff; --dim: #8fa8cc; --soft: #7fd0ff; --gold: #ffc93c; --good: #5ef0a6; --panel: rgba(6, 18, 43, .82); --line: rgba(127, 208, 255, .3); }
+* { box-sizing: border-box; }
+html { background: #06122b; }
+body { margin: 0; min-height: 100vh; background: linear-gradient(#06122b, #0b2752 60%, #16508f); color: var(--ink);
+  font-family: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-weight: 800; }
+main { max-width: 34rem; margin: 0 auto; padding: 1.4rem 1.1rem 2rem; }
+header { display: flex; align-items: center; gap: .7rem; font-size: 1.5rem; font-weight: 900; letter-spacing: .04em; }
+header img { width: 2.4rem; height: 2.4rem; }
+article { margin-top: 1.2rem; background: var(--panel); border: 2px solid var(--line); border-radius: 1.4rem; padding: 1.3rem 1.2rem; }
+.who { margin: 0; color: var(--dim); font-weight: 700; } .who b { color: var(--soft); font-size: 1.2rem; letter-spacing: .1em; }
+h1 { margin: .3rem 0 .2rem; font-size: 2.6rem; font-weight: 900; line-height: 1.05; }
+.score { margin: 0; color: var(--dim); } .score b { color: var(--gold); font-size: 2.2rem; font-weight: 900; margin-left: .3rem; }
+.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; margin-top: 1rem; }
+.tile { background: rgba(127, 208, 255, .07); border-radius: 1rem; padding: .8rem .9rem; display: flex; flex-direction: column; gap: .15rem; }
+.tile span { color: var(--dim); font-size: .8rem; } .tile b { font-size: 2rem; font-weight: 900; } .tile small { color: var(--ink); font-size: .85rem; font-weight: 700; }
+.eyes b { color: var(--good); } .hands b { color: var(--gold); }
+.pro { margin: 1rem 0 0; font-size: 1.05rem; line-height: 1.4; }
+button, .play { display: block; width: 100%; margin-top: 1rem; padding: .9rem; border-radius: 1rem; border: 0; font: inherit; font-size: 1.15rem;
+  text-align: center; text-decoration: none; cursor: pointer; }
+button { background: rgba(127, 208, 255, .14); color: var(--ink); border: 2px solid var(--line); }
+.play { background: var(--gold); color: #06122b; font-weight: 900; }
+.cta { margin-top: 1.4rem; } .cta p { color: var(--dim); font-weight: 700; line-height: 1.45; } .cta .tag { color: var(--soft); font-size: 1.2rem; font-weight: 800; margin-bottom: .3rem; }
+footer { margin-top: 1.4rem; color: var(--dim); font-size: .8rem; font-weight: 600; line-height: 1.5; }

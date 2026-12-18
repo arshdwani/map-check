@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#06122b" />
+  <meta name="description" content="Map Check: a 90-second split-attention booth game. Hands on the lane, eyes on the map." />
+  <title>Map Check</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <style>
+    html, body { margin: 0; height: 100%; background: #06122b; overflow: hidden; }
+    body { touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+    canvas { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
+    #rotate { display: none; position: fixed; left: 0; right: 0; bottom: 14vh; text-align: center; padding: 0 24px;
+      font: 800 20px ui-rounded, system-ui, -apple-system, sans-serif; color: #7fd0ff; pointer-events: none; }
+    @media (orientation: portrait) and (max-width: 900px) { #rotate { display: block; } }
+  </style>
+</head>
+<body>
+  <canvas id="game" aria-label="Map Check game"></canvas>
+  <div id="rotate">Turn your phone sideways: Map Check plays in landscape.</div>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>

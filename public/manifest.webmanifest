@@ -1,0 +1,11 @@
+{
+  "name": "Map Check",
+  "short_name": "Map Check",
+  "description": "A 90-second split-attention booth game: hands on the lane, eyes on the map.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#06122b",
+  "theme_color": "#06122b",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
