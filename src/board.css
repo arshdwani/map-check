@@ -1,0 +1,45 @@
+/* Booth board (second monitor). Sized in vh so it fills any TV or monitor. */
+:root { --ink: #ffffff; --dim: #a9c4e8; --soft: #a9d4ff; --gold: #ffe14d; --red: #ff4a55; --good: #5ef0a6; --panel: #0b2350; --line: #ffffff; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { background: #2f97ee; color: var(--ink); overflow: hidden;
+  font-family: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-weight: 800; }
+#sky { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.wrap { position: relative; display: grid; grid-template-columns: 1.15fr 1fr; grid-template-rows: auto 1fr auto; gap: 2.2vh 2.2vw; height: 100%; padding: 3.5vh 3vw; }
+header { grid-column: 1 / -1; display: flex; align-items: center; gap: 1.6vw; }
+header { height: 12vh; align-items: center; }
+h1 { font-size: 10vh; line-height: 1; margin: 0; font-weight: 900; letter-spacing: -.02em; text-shadow: 1.10vh 0.00vh 0 var(--panel), 1.09vh 0.17vh 0 var(--panel), 1.05vh 0.34vh 0 var(--panel), 0.98vh 0.50vh 0 var(--panel), 0.89vh 0.65vh 0 var(--panel), 0.78vh 0.78vh 0 var(--panel), 0.65vh 0.89vh 0 var(--panel), 0.50vh 0.98vh 0 var(--panel), 0.34vh 1.05vh 0 var(--panel), 0.17vh 1.09vh 0 var(--panel), 0.00vh 1.10vh 0 var(--panel), -0.17vh 1.09vh 0 var(--panel), -0.34vh 1.05vh 0 var(--panel), -0.50vh 0.98vh 0 var(--panel), -0.65vh 0.89vh 0 var(--panel), -0.78vh 0.78vh 0 var(--panel), -0.89vh 0.65vh 0 var(--panel), -0.98vh 0.50vh 0 var(--panel), -1.05vh 0.34vh 0 var(--panel), -1.09vh 0.17vh 0 var(--panel), -1.10vh 0.00vh 0 var(--panel), -1.09vh -0.17vh 0 var(--panel), -1.05vh -0.34vh 0 var(--panel), -0.98vh -0.50vh 0 var(--panel), -0.89vh -0.65vh 0 var(--panel), -0.78vh -0.78vh 0 var(--panel), -0.65vh -0.89vh 0 var(--panel), -0.50vh -0.98vh 0 var(--panel), -0.34vh -1.05vh 0 var(--panel), -0.17vh -1.09vh 0 var(--panel), -0.00vh -1.10vh 0 var(--panel), 0.17vh -1.09vh 0 var(--panel), 0.34vh -1.05vh 0 var(--panel), 0.50vh -0.98vh 0 var(--panel), 0.65vh -0.89vh 0 var(--panel), 0.78vh -0.78vh 0 var(--panel), 0.89vh -0.65vh 0 var(--panel), 0.98vh -0.50vh 0 var(--panel), 1.05vh -0.34vh 0 var(--panel), 1.09vh -0.17vh 0 var(--panel); }
+.tag { color: var(--gold); font-size: 2.4vh; font-weight: 900; line-height: 1.35; margin-left: 1vw; text-shadow: 0.45vh 0.00vh 0 var(--panel), 0.42vh 0.17vh 0 var(--panel), 0.32vh 0.32vh 0 var(--panel), 0.17vh 0.42vh 0 var(--panel), 0.00vh 0.45vh 0 var(--panel), -0.17vh 0.42vh 0 var(--panel), -0.32vh 0.32vh 0 var(--panel), -0.42vh 0.17vh 0 var(--panel), -0.45vh 0.00vh 0 var(--panel), -0.42vh -0.17vh 0 var(--panel), -0.32vh -0.32vh 0 var(--panel), -0.17vh -0.42vh 0 var(--panel), -0.00vh -0.45vh 0 var(--panel), 0.17vh -0.42vh 0 var(--panel), 0.32vh -0.32vh 0 var(--panel), 0.42vh -0.17vh 0 var(--panel); }
+.tag small { display: block; color: var(--ink); font-size: 2vh; font-weight: 800; }
+section { background: var(--panel); border: .5vh solid var(--line); border-radius: 3vh; padding: 2.4vh 2vw; overflow: hidden; }
+h2 { margin: 0 0 1.6vh; font-size: 3.2vh; font-weight: 900; }
+h2 small { color: var(--dim); font-size: 2.1vh; font-weight: 700; margin-left: .6vw; }
+.sample { color: var(--dim); font-size: 1.8vh; font-weight: 600; margin-left: .7vw; }
+h2.gold { color: var(--gold); } h2.good { color: var(--good); }
+ol { list-style: none; margin: 0; padding: 0; }
+li { display: grid; grid-template-columns: 4vh 1fr auto; align-items: baseline; gap: 1vw; font-size: 4.1vh; padding: .55vh 0; border-bottom: 1px solid rgba(127,208,255,.08); }
+li .n { color: var(--dim); font-size: 3vh; } li:first-child .n { color: var(--gold); }
+li .v { font-variant-numeric: tabular-nums; } li .s { color: var(--dim); font-size: 2.2vh; font-weight: 600; margin-left: .8vw; }
+li.fresh { animation: fresh 2.5s ease-out; }
+@keyframes fresh { from { background: rgba(255, 201, 60, .35); } to { background: transparent; } }
+/* The empty message is a list item too: a block, or it lands in the narrow rank column and prints one word per line. */
+li.empty { display: block; color: var(--dim); font-size: 2.8vh; line-height: 1.45; font-weight: 600; border-bottom: 0; }
+/* Nab peeks over the panel that ranks the people who catch him. */
+#nab { position: absolute; right: 2%; bottom: calc(100% - 2.8vh); height: 23vh; width: auto; pointer-events: none; z-index: 1; }
+.right { position: relative; display: grid; grid-template-rows: 1fr auto; gap: 2.2vh; min-height: 0; }
+#live { position: relative; }
+#live .big { font-size: 9vh; font-weight: 900; font-variant-numeric: tabular-nums; line-height: 1; }
+#live .row { display: flex; gap: 2vw; margin-top: 1.2vh; font-size: 2.8vh; color: var(--dim); }
+#live .row b { color: var(--ink); }
+#pulse { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; flex-direction: column; pointer-events: none; opacity: 0; transition: opacity .15s; background: rgba(11, 35, 80, .55); z-index: 2; }
+#pulse.on { opacity: 1; }
+#pulse-nab { height: 46vh; width: auto; margin-bottom: -5vh; }
+#pulse .msg { position: relative; background: var(--panel); border: .9vh solid currentColor; border-radius: 4vh; padding: 2.4vh 5vw 3vh; text-align: center; }
+#pulse .msg b { display: block; font-size: 11vh; font-weight: 900; letter-spacing: .04em; }
+#pulse .msg span { font-size: 3.6vh; color: var(--ink); }
+#pulse.hunter { color: var(--red); } #pulse.spot { color: var(--good); } #pulse.caught { color: var(--red); }
+footer { grid-column: 1 / -1; display: flex; justify-content: space-between; color: var(--ink); font-size: 2vh; font-weight: 700; align-items: center; }
+footer > span:first-child { background: var(--panel); border-radius: 2vh; padding: .5vh 1.2vw; }
+#op { display: none; gap: 1vw; } body.operator #op { display: flex; }
+button { font: inherit; font-size: 2vh; background: var(--panel); color: var(--ink); border: 2px solid var(--line); border-radius: 1vh; padding: .8vh 1.2vw; cursor: pointer; }
+button.warn { border-color: var(--red); }

@@ -1,0 +1,5 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Balance table (bots)" type="NodeJSConfigurationType" path-to-js-file="tools/balance.ts" application-parameters="40" working-dir="$PROJECT_DIR$">
+    <method v="2" />
+  </configuration>
+</component>
